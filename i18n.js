@@ -313,7 +313,7 @@ const TRANSLATIONS = {
     footer_stats: "訪問・ダウンロード統計",
     yt_kicker: "REAL MOLLY'S STORY",
     yt_title: "本物のモリーの物語",
-    yt_sub: "ゲームのシェルティ「モリー」は、実際に一緒に暮らしている5歳のセーブル・シェルティです。モリーの本当の日常と習慣を、韓国語・英語・日本語のYouTubeチャンネルでご覧ください。",
+    yt_sub: "ゲームのシェルティ「モリー」は、実際に一緒に暮らしている5歳のセーブル・シェルティです。モリーの本当の日常と習慣を、韓国語・英語・日本語のYouTubeチャンネルで紹介しています。",
     yt_recommended: "おすすめ",
     yt_ko_desc: "ゲームのシェルティ「モリー」の本当の物語！5歳のセーブル・シェルティ、モリーの本当の日常と習慣を韓国語で届けるチャンネル。",
     yt_en_desc: "Sheltie Lifeのモデルになった本物のセーブル・シェルティに会える、本当の習慣や心温まる物語、毎日のひとときを英語で届けるチャンネル。",
@@ -448,14 +448,37 @@ const TRANSLATIONS = {
   }
 };
 
+// Localized static pages: / (ko), /en/ (en), /ja/ (ja).
+const LANG_PATHS = { ko: "/", en: "/en/", ja: "/ja/" };
+
+function langFromPath() {
+  const p = window.location.pathname;
+  if (/^\/en(\/|$)/.test(p)) return "en";
+  if (/^\/ja(\/|$)/.test(p)) return "ja";
+  return null;
+}
+
 function detectInitialLang() {
   const params = new URLSearchParams(window.location.search);
   const q = (params.get("lang") || "").toLowerCase();
-  if (q === "ko" || q === "en" || q === "ja") return q;
+  if (q === "ko" || q === "en" || q === "ja") return q; // backwards-compatible ?lang=
+  const fromPath = langFromPath();
+  if (fromPath) return fromPath;
+  if (/^\/(index\.html)?$/.test(window.location.pathname)) return "ko"; // native Korean root
   const nav = (navigator.language || "ko").toLowerCase();
   if (nav.startsWith("ja")) return "ja";
   if (nav.startsWith("en")) return "en";
   return "ko";
+}
+
+// URL of the static page for the given language, keeping other query params
+// (utm_*, stats=1, ...) and the #hash. The legacy ?lang= param is dropped
+// because the path itself carries the language.
+function localizedUrl(lang) {
+  const url = new URL(window.location.href);
+  url.searchParams.delete("lang");
+  url.pathname = LANG_PATHS[lang] || "/";
+  return url.pathname + url.search + url.hash;
 }
 
 function applyLanguage(lang, updateUrl = false) {
@@ -482,11 +505,7 @@ function applyLanguage(lang, updateUrl = false) {
 
   if (typeof refreshStatsText === "function") refreshStatsText();
 
-  if (updateUrl) {
-    const url = new URL(window.location.href);
-    url.searchParams.set("lang", lang);
-    window.history.replaceState({}, "", url.toString());
-  }
+
 }
 
 // Send an event straight to GA4 (G-220LFDBYZE) through the Google tag loaded by GTM.
@@ -540,7 +559,7 @@ window.googleTranslateElementInit = function () {
   if (window.google && window.google.translate) {
     new window.google.translate.TranslateElement(
       {
-        pageLanguage: "ko",
+        pageLanguage: document.documentElement.lang || "ko",
         autoDisplay: false
       },
       "google_translate_element"
@@ -549,12 +568,32 @@ window.googleTranslateElementInit = function () {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Backwards-compatible ?lang=en|ja|ko on the promo pages: move to the matching
+  // static language URL, keeping utm_* / stats params and the #hash.
+  const legacyLang = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+  const onPromoPage = langFromPath() !== null || /^\/(index\.html)?$/.test(window.location.pathname);
+  if (onPromoPage && LANG_PATHS[legacyLang]) {
+    const currentLang = langFromPath() || "ko";
+    if (legacyLang !== currentLang) {
+      window.location.replace(localizedUrl(legacyLang));
+      return;
+    }
+    const clean = new URL(window.location.href);
+    clean.searchParams.delete("lang");
+    window.history.replaceState({}, "", clean.pathname + clean.search + clean.hash);
+  }
+
   const initialLang = detectInitialLang();
   applyLanguage(initialLang, false);
 
   document.querySelectorAll(".lang-pill").forEach((btn) => {
     btn.addEventListener("click", () => {
-      applyLanguage(btn.getAttribute("data-lang"), true);
+      const target = btn.getAttribute("data-lang");
+      if (!LANG_PATHS[target]) return;
+      const dest = localizedUrl(target);
+      const here = window.location.pathname + window.location.search + window.location.hash;
+      if (dest === here) { applyLanguage(target, false); return; }
+      window.location.assign(dest);
     });
   });
 

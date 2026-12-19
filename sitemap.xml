@@ -6,9 +6,30 @@
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://yhy3632.github.io/?lang=ko" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://yhy3632.github.io/?lang=en" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://yhy3632.github.io/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yhy3632.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yhy3632.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yhy3632.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yhy3632.github.io/en/" />
+  </url>
+  <url>
+    <loc>https://yhy3632.github.io/en/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yhy3632.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yhy3632.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yhy3632.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yhy3632.github.io/en/" />
+  </url>
+  <url>
+    <loc>https://yhy3632.github.io/ja/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yhy3632.github.io/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://yhy3632.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yhy3632.github.io/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yhy3632.github.io/en/" />
   </url>
   <url>
     <loc>https://yhy3632.github.io/sheltie-life/</loc>
