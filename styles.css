@@ -271,7 +271,8 @@ img {
 
 .hero h1 {
   font-family: "Gowun Batang", "Noto Sans KR", "Noto Sans JP", Georgia, serif;
-  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-size: clamp(1.8rem, 3.2vw, 2.75rem);
+  word-break: keep-all;
   line-height: 1.24;
   letter-spacing: -0.025em;
   margin: 0 0 18px;
@@ -463,7 +464,9 @@ img {
 /* Sections */
 .section {
   padding: 72px 0;
+  scroll-margin-top: 76px;
 }
+h2, h3, p { word-break: keep-all; }
 
 .section-warm {
   background: var(--surface-warm);
