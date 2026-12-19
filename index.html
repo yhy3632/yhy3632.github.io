@@ -54,6 +54,11 @@
         "@type": "WebSite",
         "name": "셀티 키우기 & 보더콜리 키우기 (Sheltie Life & Border Collie Life)",
         "url": "https://yhy3632.github.io/",
+        "sameAs": [
+          "https://www.youtube.com/@%EA%B2%AC%EC%8B%AC%EC%A0%80%EA%B2%A9",
+          "https://www.youtube.com/@yoonmolly",
+          "https://www.youtube.com/@yoonmolly_jp"
+        ],
         "inLanguage": ["ko", "en", "ja"],
         "description": "반려견을 키우고 싶은 분, 셀티(셔틀랜드 쉽독)와 보더콜리를 키우는 분, 과거에 반려견을 키웠던 분을 위한 무료 힐링 반려견 체험 게임 공식 홈페이지."
       },
@@ -143,6 +148,7 @@
         <a href="#games" data-i18n="nav_games">게임 소개</a>
         <a href="#download" data-i18n="nav_download">다운로드</a>
         <a href="#install-guide" data-i18n="nav_install">설치 방법</a>
+        <a href="#youtube" data-i18n="nav_youtube">유튜브</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
       </nav>
 
@@ -341,6 +347,12 @@
                  data-i18n="sheltie_web_btn">
                 ▶️ 설치 없이 웹에서 바로 플레이
               </a>
+              <div class="apk-counter" id="apkCounter" hidden>
+                <span class="apk-counter-dot" aria-hidden="true"></span>
+                <span data-i18n="apk_count_label">GitHub APK 다운로드</span>
+                <strong id="apkCounterValue" class="notranslate"></strong><span data-i18n="apk_count_unit">회</span>
+                <button type="button" class="stats-link" data-open-stats data-i18n="stats_link">통계 보기</button>
+              </div>
               <div class="game-meta" data-i18n="sheltie_meta">안드로이드 설치가 처음이라면 아래 ‘설치 방법’을 따라 해주세요.</div>
             </div>
           </article>
@@ -585,6 +597,58 @@
         </div>
       </div>
     </section>
+
+    <!-- Official YouTube Channels -->
+    <section id="youtube" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="yt_kicker">REAL MOLLY'S STORY</span>
+          <h2 data-i18n="yt_title">실제 몰리의 이야기</h2>
+          <p data-i18n="yt_sub">게임 속 셀티 ‘몰리’는 실제로 함께 사는 5살 세이블 셀티예요. 몰리의 진짜 일상과 습관을 한국어·영어·일본어 유튜브 채널에서 만나보세요.</p>
+        </div>
+
+        <div class="yt-grid">
+          <a class="yt-card" data-channel="ko" href="https://www.youtube.com/@%EA%B2%AC%EC%8B%AC%EC%A0%80%EA%B2%A9" target="_blank" rel="noopener"
+             data-track-event="youtube_channel_click" data-track-channel="ko">
+            <div class="yt-card-top">
+              <span class="yt-lang notranslate">한국어</span>
+              <span class="yt-rec" data-i18n="yt_recommended">추천</span>
+            </div>
+            <div class="yt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="#fff" d="M9.5 7.5v9l7.5-4.5z"/></svg></div>
+            <h3 class="notranslate">견심저격</h3>
+            <p class="yt-handle notranslate">@견심저격</p>
+            <p class="yt-desc" data-i18n="yt_ko_desc">게임 속 셀티 ‘몰리’의 실제 이야기! 5살 세이블 셀티 몰리의 진짜 일상과 습관을 한국어로 만나는 채널.</p>
+            <span class="yt-cta"><span data-i18n="yt_visit">채널 보러 가기</span> →</span>
+          </a>
+
+          <a class="yt-card" data-channel="en" href="https://www.youtube.com/@yoonmolly" target="_blank" rel="noopener"
+             data-track-event="youtube_channel_click" data-track-channel="en">
+            <div class="yt-card-top">
+              <span class="yt-lang notranslate">English</span>
+              <span class="yt-rec" data-i18n="yt_recommended">추천</span>
+            </div>
+            <div class="yt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="#fff" d="M9.5 7.5v9l7.5-4.5z"/></svg></div>
+            <h3 class="notranslate">Yoon! Molly</h3>
+            <p class="yt-handle notranslate">@yoonmolly</p>
+            <p class="yt-desc" data-i18n="yt_en_desc">셀티 키우기의 모델이 된 진짜 세이블 셀티를 만나보세요 — 실제 습관, 포근한 이야기, 매일의 순간을 영어로 담은 채널.</p>
+            <span class="yt-cta"><span data-i18n="yt_visit">채널 보러 가기</span> →</span>
+          </a>
+
+          <a class="yt-card" data-channel="ja" href="https://www.youtube.com/@yoonmolly_jp" target="_blank" rel="noopener"
+             data-track-event="youtube_channel_click" data-track-channel="ja">
+            <div class="yt-card-top">
+              <span class="yt-lang notranslate">日本語</span>
+              <span class="yt-rec" data-i18n="yt_recommended">추천</span>
+            </div>
+            <div class="yt-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="#fff" d="M9.5 7.5v9l7.5-4.5z"/></svg></div>
+            <h3 class="notranslate">ユンモリー シェルティの物語</h3>
+            <p class="yt-handle notranslate">@yoonmolly_jp</p>
+            <p class="yt-desc" data-i18n="yt_ja_desc">게임의 모델이 된 진짜 몰리의 일상과 마음 따뜻해지는 이야기를 일본어로 전하는 채널.</p>
+            <span class="yt-cta"><span data-i18n="yt_visit">채널 보러 가기</span> →</span>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -598,9 +662,39 @@
         <a href="https://yhy3632.github.io/bordercollie-life/" target="_blank" rel="noopener" data-i18n="footer_bc">보더콜리 키우기 웹</a>
         <a href="https://github.com/yhy3632/sheltie-life/releases/download/v0.15.0/sheltie-0.15.0.apk" download data-i18n="footer_apk">셀티 APK 다운로드</a>
         <a href="#install-guide" data-i18n="footer_install">안드로이드 설치 안내</a>
+        <a href="#youtube" data-i18n="nav_youtube">유튜브</a>
+        <a href="?stats=1" data-open-stats data-i18n="footer_stats">방문·다운로드 통계</a>
       </div>
     </div>
   </footer>
+
+
+  <!-- Live stats modal -->
+  <div class="stats-overlay" id="statsOverlay" hidden>
+    <div class="stats-modal" role="dialog" aria-modal="true" aria-labelledby="statsTitle">
+      <button type="button" class="stats-close" id="statsClose" aria-label="Close">×</button>
+      <h2 id="statsTitle" data-i18n="stats_title">실시간 통계</h2>
+
+      <div class="stats-block">
+        <h3 data-i18n="stats_visits_title">방문자 수</h3>
+        <p data-i18n="stats_visits_body">홈페이지 방문 수와 버튼 클릭(APK 다운로드, 웹 플레이, 유튜브 채널)은 Google 애널리틱스에 자동으로 기록됩니다. 방문 통계는 사이트 운영자가 Google 애널리틱스에서 확인할 수 있어요.</p>
+        <a class="btn btn-secondary stats-ga" href="https://analytics.google.com/" target="_blank" rel="noopener" data-i18n="stats_ga_btn">📊 Google 애널리틱스 열기</a>
+      </div>
+
+      <div class="stats-block">
+        <h3 data-i18n="stats_dl_title">APK 다운로드 수 (GitHub 공개 집계)</h3>
+        <p class="stats-status" id="statsStatus" data-i18n="stats_loading">불러오는 중…</p>
+        <div id="statsTableWrap" hidden>
+          <p class="stats-total"><span data-i18n="stats_total">총 APK 다운로드</span> <strong id="statsTotal" class="notranslate"></strong><span data-i18n="apk_count_unit">회</span></p>
+          <table class="stats-table">
+            <thead><tr><th data-i18n="stats_th_release">릴리스</th><th data-i18n="stats_th_file">파일</th><th data-i18n="stats_th_count">다운로드</th></tr></thead>
+            <tbody id="statsTbody" class="notranslate"></tbody>
+          </table>
+        </div>
+        <p class="stats-note" data-i18n="stats_note">GitHub가 집계한 실제 APK 파일 다운로드 횟수입니다(봇 다운로드가 포함될 수 있음). 웹에서 바로 플레이한 횟수는 포함되지 않습니다.</p>
+      </div>
+    </div>
+  </div>
 
   <script src="i18n.js"></script>
 </body>

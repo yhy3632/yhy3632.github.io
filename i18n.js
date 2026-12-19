@@ -8,6 +8,31 @@ const TRANSLATIONS = {
     nav_download: "다운로드",
     nav_install: "설치 방법",
     nav_faq: "FAQ",
+    nav_youtube: "유튜브",
+    apk_count_label: "GitHub APK 다운로드",
+    apk_count_unit: "회",
+    stats_link: "통계 보기",
+    footer_stats: "방문·다운로드 통계",
+    yt_kicker: "REAL MOLLY'S STORY",
+    yt_title: "실제 몰리의 이야기",
+    yt_sub: "게임 속 셀티 ‘몰리’는 실제로 함께 사는 5살 세이블 셀티예요. 몰리의 진짜 일상과 습관을 한국어·영어·일본어 유튜브 채널에서 만나보세요.",
+    yt_recommended: "추천",
+    yt_ko_desc: "게임 속 셀티 ‘몰리’의 실제 이야기! 5살 세이블 셀티 몰리의 진짜 일상과 습관을 한국어로 만나는 채널.",
+    yt_en_desc: "셀티 키우기의 모델이 된 진짜 세이블 셀티를 만나보세요 — 실제 습관, 포근한 이야기, 매일의 순간을 영어로 담은 채널.",
+    yt_ja_desc: "게임의 모델이 된 진짜 몰리의 일상과 마음 따뜻해지는 이야기를 일본어로 전하는 채널.",
+    yt_visit: "채널 보러 가기",
+    stats_title: "실시간 통계",
+    stats_visits_title: "방문자 수",
+    stats_visits_body: "홈페이지 방문 수와 버튼 클릭(APK 다운로드, 웹 플레이, 유튜브 채널)은 Google 애널리틱스에 자동으로 기록됩니다. 방문 통계는 사이트 운영자가 Google 애널리틱스에서 확인할 수 있어요.",
+    stats_ga_btn: "📊 Google 애널리틱스 열기",
+    stats_dl_title: "APK 다운로드 수 (GitHub 공개 집계)",
+    stats_loading: "불러오는 중…",
+    stats_error: "지금은 GitHub 다운로드 집계를 불러오지 못했어요. 잠시 후 다시 확인해 주세요.",
+    stats_total: "총 APK 다운로드",
+    stats_th_release: "릴리스",
+    stats_th_file: "파일",
+    stats_th_count: "다운로드",
+    stats_note: "GitHub가 집계한 실제 APK 파일 다운로드 횟수입니다(봇 다운로드가 포함될 수 있음). 웹에서 바로 플레이한 횟수는 포함되지 않습니다.",
     all_lang_btn: "🌐 모든 언어",
     all_lang_title: "전 세계 언어 자동 번역",
     all_lang_hint: "원하시는 언어를 선택하면 페이지 전체가 즉시 자동 번역됩니다.",
@@ -132,6 +157,31 @@ const TRANSLATIONS = {
     nav_download: "Download",
     nav_install: "Install Guide",
     nav_faq: "FAQ",
+    nav_youtube: "YouTube",
+    apk_count_label: "GitHub APK downloads",
+    apk_count_unit: "",
+    stats_link: "View stats",
+    footer_stats: "Visit & download stats",
+    yt_kicker: "REAL MOLLY'S STORY",
+    yt_title: "The Real Molly's Story",
+    yt_sub: "Molly, the Sheltie in the game, is a real 5-year-old sable Sheltie. Meet her real daily life and habits on our Korean, English, and Japanese YouTube channels.",
+    yt_recommended: "Recommended",
+    yt_ko_desc: "The real story of Molly, the Sheltie in the game — the real daily life and habits of 5-year-old sable Sheltie Molly, in Korean.",
+    yt_en_desc: "Meet the real sable Sheltie behind Sheltie Life — real habits, cozy stories, and daily moments in English.",
+    yt_ja_desc: "The daily life and heartwarming stories of the real Molly who inspired the game, in Japanese.",
+    yt_visit: "Visit channel",
+    stats_title: "Live Stats",
+    stats_visits_title: "Visitors",
+    stats_visits_body: "Homepage visits and button clicks (APK downloads, web play, YouTube channels) are recorded automatically in Google Analytics. The site owner can view visitor stats in Google Analytics.",
+    stats_ga_btn: "📊 Open Google Analytics",
+    stats_dl_title: "APK Downloads (GitHub public count)",
+    stats_loading: "Loading…",
+    stats_error: "Couldn't load GitHub download counts right now. Please check again later.",
+    stats_total: "Total APK downloads",
+    stats_th_release: "Release",
+    stats_th_file: "File",
+    stats_th_count: "Downloads",
+    stats_note: "Real APK file download counts as reported by GitHub (may include bot downloads). Web plays are not included.",
     all_lang_btn: "🌐 All Languages",
     all_lang_title: "Auto-Translate to Any Language",
     all_lang_hint: "Pick any language below to translate the entire page instantly.",
@@ -256,6 +306,31 @@ const TRANSLATIONS = {
     nav_download: "ダウンロード",
     nav_install: "インストール方法",
     nav_faq: "FAQ",
+    nav_youtube: "YouTube",
+    apk_count_label: "GitHub APKダウンロード",
+    apk_count_unit: "回",
+    stats_link: "統計を見る",
+    footer_stats: "訪問・ダウンロード統計",
+    yt_kicker: "REAL MOLLY'S STORY",
+    yt_title: "本物のモリーの物語",
+    yt_sub: "ゲームのシェルティ「モリー」は、実際に一緒に暮らしている5歳のセーブル・シェルティです。モリーの本当の日常と習慣を、韓国語・英語・日本語のYouTubeチャンネルでご覧ください。",
+    yt_recommended: "おすすめ",
+    yt_ko_desc: "ゲームのシェルティ「モリー」の本当の物語！5歳のセーブル・シェルティ、モリーの本当の日常と習慣を韓国語で届けるチャンネル。",
+    yt_en_desc: "Sheltie Lifeのモデルになった本物のセーブル・シェルティに会える、本当の習慣や心温まる物語、毎日のひとときを英語で届けるチャンネル。",
+    yt_ja_desc: "ゲームのモデルになった本物のモリーの日常と心温まる物語を日本語でお届けするチャンネル。",
+    yt_visit: "チャンネルを見る",
+    stats_title: "リアルタイム統計",
+    stats_visits_title: "訪問者数",
+    stats_visits_body: "ホームページの訪問数とボタンのクリック（APKダウンロード、Webプレイ、YouTubeチャンネル）はGoogle アナリティクスに自動で記録されます。訪問統計はサイト運営者がGoogle アナリティクスで確認できます。",
+    stats_ga_btn: "📊 Google アナリティクスを開く",
+    stats_dl_title: "APKダウンロード数（GitHub公開集計）",
+    stats_loading: "読み込み中…",
+    stats_error: "現在GitHubのダウンロード集計を読み込めませんでした。しばらくしてから再度ご確認ください。",
+    stats_total: "APKダウンロード合計",
+    stats_th_release: "リリース",
+    stats_th_file: "ファイル",
+    stats_th_count: "ダウンロード",
+    stats_note: "GitHubが集計した実際のAPKファイルのダウンロード回数です（ボットによるダウンロードを含む場合があります）。Webプレイ回数は含まれません。",
     all_lang_btn: "🌐 すべての言語",
     all_lang_title: "世界中の言語へ自動翻訳",
     all_lang_hint: "言語を選ぶとページ全体がすぐに自動翻訳されます。",
@@ -401,6 +476,12 @@ function applyLanguage(lang, updateUrl = false) {
     btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
   });
 
+  document.querySelectorAll(".yt-card").forEach((card) => {
+    card.classList.toggle("recommended", card.getAttribute("data-channel") === lang);
+  });
+
+  if (typeof refreshStatsText === "function") refreshStatsText();
+
   if (updateUrl) {
     const url = new URL(window.location.href);
     url.searchParams.set("lang", lang);
@@ -408,13 +489,51 @@ function applyLanguage(lang, updateUrl = false) {
   }
 }
 
-function trackEvent(eventName, label) {
+// Send an event straight to GA4 (G-220LFDBYZE) through the Google tag loaded by GTM.
+// Uses the gtag "arguments" command form, which the GTM Google tag processes.
+// page_view itself is sent once by GTM on load, so we never send page_view here.
+const GA4_ID = "G-220LFDBYZE";
+function ga4Event(eventName, params) {
   window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-    event: eventName,
-    game_label: label,
-    page_lang: document.documentElement.lang || "ko"
-  });
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag("event", eventName, Object.assign({ send_to: GA4_ID }, params || {}));
+}
+
+function trackClick(el) {
+  const kind = el.getAttribute("data-track-event") || "";
+  const label = el.getAttribute("data-track-label") || "";
+  const href = el.getAttribute("href") || "";
+  const lang = document.documentElement.lang || "ko";
+  window.dataLayer = window.dataLayer || [];
+
+  if (kind === "download_apk_click" || /\.apk(\?|$)/i.test(href)) {
+    const fileName = decodeURIComponent(href.split("/").pop() || "");
+    const m = fileName.match(/(\d+\.\d+\.\d+)/);
+    const game = /border/i.test(fileName) ? "bordercollie" : "sheltie";
+    window.dataLayer.push({ event: "download_apk_click", game_label: label, page_lang: lang });
+    ga4Event("apk_download", {
+      game: game,
+      version: m ? m[1] : "",
+      file_name: fileName,
+      link_url: href,
+      button_location: label || "footer",
+      transport_type: "beacon"
+    });
+    return;
+  }
+
+  if (kind === "play_web_click") {
+    const game = /border/i.test(label) ? "bordercollie" : "sheltie";
+    window.dataLayer.push({ event: "play_web_click", game_label: label, page_lang: lang });
+    ga4Event("web_play_click", { game: game, button_location: label, transport_type: "beacon" });
+    return;
+  }
+
+  if (kind === "youtube_channel_click") {
+    const channel = el.getAttribute("data-track-channel") || "";
+    window.dataLayer.push({ event: "youtube_channel_click", channel: channel, page_lang: lang });
+    ga4Event("youtube_channel_click", { channel: channel, link_url: href, transport_type: "beacon" });
+  }
 }
 
 window.googleTranslateElementInit = function () {
@@ -457,15 +576,12 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Analytics click tracking
-  document.querySelectorAll("[data-track-event]").forEach((el) => {
-    el.addEventListener("click", () => {
-      trackEvent(
-        el.getAttribute("data-track-event"),
-        el.getAttribute("data-track-label") || ""
-      );
-    });
+  // Analytics click tracking (GA4 events via GTM's Google tag)
+  document.querySelectorAll('[data-track-event], a[href$=".apk"]').forEach((el) => {
+    el.addEventListener("click", () => trackClick(el));
   });
+
+  initDownloadStats();
 
   // All-languages Google Translate popover
   const tBtn = document.getElementById("translateToggleBtn");
@@ -495,3 +611,122 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+// ---------- Live APK download stats (GitHub public Releases API) ----------
+const RELEASE_SOURCES = [
+  { game: "sheltie", url: "https://api.github.com/repos/yhy3632/sheltie-life/releases?per_page=100" },
+  { game: "bordercollie", url: "https://api.github.com/repos/yhy3632/bordercollie-life/releases?per_page=100" }
+];
+let statsData = null; // { rows: [{game, tag, file, count}], total }
+let statsState = "loading"; // loading | ok | error
+
+function refreshStatsText() {
+  const dict = TRANSLATIONS[document.documentElement.lang] || TRANSLATIONS.ko;
+  const status = document.getElementById("statsStatus");
+  if (!status) return;
+  if (statsState === "loading") status.textContent = dict.stats_loading;
+  else if (statsState === "error") status.textContent = dict.stats_error;
+  else status.textContent = "";
+  status.hidden = statsState === "ok";
+}
+
+function renderStats() {
+  const counter = document.getElementById("apkCounter");
+  const counterValue = document.getElementById("apkCounterValue");
+  const wrap = document.getElementById("statsTableWrap");
+  const tbody = document.getElementById("statsTbody");
+  const totalEl = document.getElementById("statsTotal");
+
+  if (statsState === "ok" && statsData) {
+    if (counter && counterValue) {
+      counterValue.textContent = statsData.total.toLocaleString();
+      counter.hidden = false;
+    }
+    if (wrap && tbody && totalEl) {
+      tbody.textContent = "";
+      statsData.rows.forEach((r) => {
+        const tr = document.createElement("tr");
+        [r.tag, r.file, r.count.toLocaleString()].forEach((v) => {
+          const td = document.createElement("td");
+          td.textContent = v;
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      totalEl.textContent = statsData.total.toLocaleString();
+      wrap.hidden = false;
+    }
+  } else {
+    if (counter) counter.hidden = true;
+    if (wrap) wrap.hidden = true;
+  }
+  refreshStatsText();
+}
+
+async function fetchReleaseStats() {
+  const rows = [];
+  let sheltieOk = false;
+  for (const src of RELEASE_SOURCES) {
+    try {
+      const res = await fetch(src.url, { headers: { Accept: "application/vnd.github+json" } });
+      if (!res.ok) { if (src.game === "sheltie") return null; continue; }
+      const list = await res.json();
+      if (!Array.isArray(list)) { if (src.game === "sheltie") return null; continue; }
+      if (src.game === "sheltie") sheltieOk = true;
+      list.forEach((rel) => {
+        (rel.assets || []).forEach((a) => {
+          if (/\.apk$/i.test(a.name || "") && typeof a.download_count === "number") {
+            rows.push({ game: src.game, tag: rel.tag_name || rel.name || "", file: a.name, count: a.download_count });
+          }
+        });
+      });
+    } catch (e) {
+      if (src.game === "sheltie") return null;
+    }
+  }
+  if (!sheltieOk) return null;
+  return { rows: rows, total: rows.reduce((s, r) => s + r.count, 0) };
+}
+
+function openStats() {
+  const overlay = document.getElementById("statsOverlay");
+  if (!overlay) return;
+  overlay.hidden = false;
+  document.body.style.overflow = "hidden";
+  const close = document.getElementById("statsClose");
+  if (close) close.focus();
+}
+
+function closeStats() {
+  const overlay = document.getElementById("statsOverlay");
+  if (!overlay || overlay.hidden) return;
+  overlay.hidden = true;
+  document.body.style.overflow = "";
+  const url = new URL(window.location.href);
+  if (url.searchParams.get("stats") === "1") {
+    url.searchParams.delete("stats");
+    window.history.replaceState({}, "", url.toString());
+  }
+}
+
+function initDownloadStats() {
+  document.querySelectorAll("[data-open-stats]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      openStats();
+    });
+  });
+  const overlay = document.getElementById("statsOverlay");
+  const close = document.getElementById("statsClose");
+  if (close) close.addEventListener("click", closeStats);
+  if (overlay) overlay.addEventListener("click", (e) => { if (e.target === overlay) closeStats(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeStats(); });
+
+  if (new URLSearchParams(window.location.search).get("stats") === "1") openStats();
+
+  fetchReleaseStats().then((data) => {
+    if (data) { statsData = data; statsState = "ok"; }
+    else statsState = "error";
+    renderStats();
+  });
+}

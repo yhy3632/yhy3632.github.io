@@ -467,6 +467,8 @@ img {
   scroll-margin-top: 76px;
 }
 h2, h3, p { word-break: keep-all; }
+:lang(ja) h1, :lang(ja) h2, :lang(ja) h3, :lang(ja) p, :lang(ja) span, :lang(ja) a, :lang(ja) div { word-break: normal; line-break: strict; }
+.yt-card, .empathy-card, .game-card, .faq-item, .install-step { min-width: 0; }
 
 .section-warm {
   background: var(--surface-warm);
@@ -1031,4 +1033,198 @@ h2, h3, p { word-break: keep-all; }
   .reassurance-box {
     padding: 20px;
   }
+}
+
+/* APK download counter */
+.apk-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+.apk-counter[hidden] { display: none; }
+.apk-counter strong { color: var(--amber-dark); font-size: 0.9rem; }
+.apk-counter-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #4c9a5b;
+  box-shadow: 0 0 0 3px rgba(76, 154, 91, 0.18);
+}
+.stats-link {
+  border: none;
+  background: none;
+  padding: 0 2px;
+  margin-left: 4px;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.stats-link:hover { color: var(--amber); }
+
+/* YouTube section */
+.yt-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.yt-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 22px 22px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.yt-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: #e3b9b3;
+}
+.yt-card.recommended {
+  border-color: #d9695c;
+  box-shadow: 0 14px 34px rgba(190, 70, 55, 0.14);
+  background: linear-gradient(180deg, #fffaf7 0%, #fffdf9 100%);
+}
+.yt-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 26px;
+}
+.yt-lang {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--ink-muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 3px 10px;
+}
+.yt-rec {
+  display: none;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: #fff;
+  background: #d94b3d;
+  border-radius: var(--radius-pill);
+  padding: 3px 10px;
+}
+.yt-card.recommended .yt-rec { display: inline-flex; }
+.yt-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #e23b2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  box-shadow: 0 6px 14px rgba(226, 59, 46, 0.22);
+}
+.yt-card h3 {
+  margin: 6px 0 0;
+  font-size: 1.18rem;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+.yt-handle {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+.yt-desc {
+  margin: 4px 0 8px;
+  font-size: 0.93rem;
+  color: var(--ink-muted);
+}
+.yt-cta {
+  margin-top: auto;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #c2332a;
+}
+
+/* Stats modal */
+.stats-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(47, 35, 26, 0.42);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+.stats-overlay[hidden] { display: none; }
+.stats-modal {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: calc(100vh - 36px);
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(47, 35, 26, 0.25);
+  padding: 28px 26px 24px;
+}
+.stats-modal h2 {
+  margin: 0 0 14px;
+  font-family: "Gowun Batang", "Noto Sans KR", "Noto Sans JP", Georgia, serif;
+  font-size: 1.45rem;
+}
+.stats-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  font-size: 1.3rem;
+  line-height: 1;
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+.stats-block {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-top: 12px;
+}
+.stats-block h3 { margin: 0 0 6px; font-size: 1rem; }
+.stats-block p { margin: 0 0 10px; font-size: 0.9rem; color: var(--ink-muted); }
+.stats-ga { padding: 9px 16px; font-size: 0.88rem; }
+.stats-total { font-size: 0.95rem !important; color: var(--ink) !important; }
+.stats-total strong { color: var(--amber-dark); font-size: 1.15rem; }
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  margin-bottom: 10px;
+}
+.stats-table th, .stats-table td {
+  text-align: left;
+  padding: 7px 6px;
+  border-bottom: 1px solid var(--border);
+}
+.stats-table th { color: var(--ink-soft); font-weight: 700; }
+.stats-table td:last-child, .stats-table th:last-child { text-align: right; }
+.stats-note { font-size: 0.78rem !important; color: var(--ink-soft) !important; margin: 6px 0 0 !important; }
+
+@media (max-width: 960px) {
+  .yt-grid { grid-template-columns: 1fr; }
 }
